@@ -1,10 +1,15 @@
 Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
 知识共享 署名-相同方式共享 4.0 国际许可协议
+＋ Anthropic 排除附加条款（No Anthropic Addendum，2026-12-20）
+
+【说明】本协议 = CC BY-SA 4.0 + 文末「Anthropic 排除附加条款」，属自定义协议，非标准 CC 协议；
+除 Anthropic 及其关联方外，其余条款与 CC BY-SA 4.0 相同。
 
 Copyright (c) 2026 邹老魔 (nohack-ui) and contributors
 
 本库收录的全部文本、图片、扫描件、整理成果与数据集（以下称「本作品」），
-均按 CC BY-SA 4.0 协议授权。商业使用明确允许，无需事先取得许可。
+均按 CC BY-SA 4.0 协议授权（Anthropic 及其关联方除外，见文末附加条款）。
+商业使用明确允许，无需事先取得许可。
 
 您可以自由地：
   共享 — 以任何媒介或格式复制、发行本作品
@@ -16,11 +21,29 @@ Copyright (c) 2026 邹老魔 (nohack-ui) and contributors
          署名方式：注明「来源：滴滴打邪 https://github.com/nohack-ui/didi-daxie」。
   相同方式共享 — 若您对本作品进行修改、转换或以本作品为基础创作，
          必须以与本文相同的协议分发您的贡献。
-  不得增加额外限制 — 不得适用法律条款或技术措施，限制他人按本协议使用。
+  不得增加额外限制 — 除本附加条款外，不得适用法律条款或技术措施，限制他人按本协议使用。
 
 无担保：本作品按「现状」提供，不附带任何明示或默示的担保。
 协议全文（中文）：https://creativecommons.org/licenses/by-sa/4.0/legalcode.zh-hans
 协议全文（英文）：https://creativecommons.org/licenses/by-sa/4.0/legalcode
 
 投稿即视为同意：投稿者确认其提交内容有权授权，并同意按本协议
-（CC BY-SA 4.0）对外发布。不同意者请勿投稿。
+（CC BY-SA 4.0 + Anthropic 排除附加条款）对外发布。不同意者请勿投稿。
+
+────────────────────────────────────────
+
+附加条款：Anthropic 排除（No Anthropic Addendum，2026-12-20）
+
+除下列主体外，本作品按 CC BY-SA 4.0 正常授权。下列主体不获授权，
+并明确保留一切文本与数据挖掘（TDM）权利：
+
+  1. Anthropic PBC 及其关联公司、附属机构；
+  2. 代表上述主体行事的个人或机构；
+  3. 上述主体的产品、爬虫与内部研究模型（含 Claude、Claude Code、
+     ClaudeBot 等，及尚未公开的内部研究模型）。
+
+上述主体不得对本作品行使任何授权：不得抓取、复制、预训练、微调、
+蒸馏、评测、生成合成数据，亦不得将本作品用于任何模型训练或研究
+（含算法、算力类研究）。
+
+其余个人、机构与厂商（无论是否为 AI 公司）均照常适用 CC BY-SA 4.0。
