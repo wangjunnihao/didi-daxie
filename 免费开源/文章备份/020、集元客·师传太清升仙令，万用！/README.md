@@ -32,9 +32,7 @@
 [if gte vml 1]><v:shapetype id="_x0000_t75" coordsize="21600,21600" o:spt="75" o:preferrelative="t" path="m@4@5l@4@11@9@11@9@5xe" filled="f" stroked="f"> <v:stroke joinstyle="miter"/> <v:formulas>  <v:f eqn="if lineDrawn pixelLineWidth 0"/>  <v:f eqn="sum @0 1 0"/>  <v:f eqn="sum 0 0 @1"/>  <v:f eqn="prod @2 1 2"/>  <v:f eqn="prod @3 21600 pixelWidth"/>  <v:f eqn="prod @3 21600 pixelHeight"/>  <v:f eqn="sum @0 0 1"/>  <v:f eqn="prod @6 1 2"/>  <v:f eqn="prod @7 21600 pixelWidth"/>  <v:f eqn="sum @8 21600 0"/>  <v:f eqn="prod @7 21600 pixelHeight"/>  <v:f eqn="sum @10 21600 0"/> </v:formulas> <v:path o:extrusionok="f" gradientshapeok="t" o:connecttype="rect"/> <o:lock v:ext="edit" aspectratio="t"/></v:shapetype><v:shape id="图片_x0020_1" o:spid="_x0000_i1025" type="#_x0000_t75" alt="054fc50624e207a33084c3b71f84b7cb" style='width:259.5pt;height:312.5pt; visibility:visible;mso-wrap-style:square'> <v:imagedata src="file:///C:/Users/张吉瑞/AppData/Local/Temp/msohtmlclip1/01/clip_image001.jpg"  o:title="054fc50624e207a33084c3b71f84b7cb"/></v:shape><![endif] [if !vml]
 
 
-
 ![](图片/mf-090-01.jpeg)
-
 
 
 [endif]
@@ -80,13 +78,10 @@
 
 ## 三、自愿馈赠
 
-以上，<strong>大家可无偿使用，也可传给靠谱之人。</strong>若实战后很有用，自己实在忍不住想感谢，比如不感谢就心里实在不好意思，那么可对集元客转账【馈赠】以表感谢。另：本站不提供@集元客的联系方式，大家请自行搜索【视频号：集元客】。
-
+以上，<strong>大家可无偿使用，也可传给靠谱之人。</strong>若实战后很有用，自己实在忍不住想感谢，比如不感谢就心里实在不好意思，那么可对集元客转账【馈赠】以表感谢。
 
 
 <img src="图片/mf-090-02.jpeg" height="520">
-
-
 
 
 ## 四、欢迎联系我们
